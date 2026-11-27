@@ -7,7 +7,11 @@ ODDBALL is a browser-based baseball dice companion with exhibition-game and leag
 
 ## Current status
 
-This repository contains the Modern-rules Dice Companion release candidate. It resolves compatible hitter and pitcher traits, hits, defensive checks, walks, possible errors, outs, six play-state oddities, stolen-base attempts, the Bunt Table, and table-defined Hit & Run outcomes with explainable calculations, suggested state changes, and retained manual overrides. Batter and pitcher profiles can be saved locally, cleared with confirmation, and backed up or restored as a validated JSON file without creating a lineup or league. The public-release usability pass is complete. Saved games, trait generation, digital scorekeeping, and league simulation are not yet implemented.
+The Modern-rules Dice Companion is the first public ODDBALL release and is live on GitHub Pages:
+
+**[Open the ODDBALL Dice Companion](https://jrow73.github.io/oddball/)**
+
+It resolves compatible hitter and pitcher traits, hits, defensive checks, walks, possible errors, outs, six play-state oddities, stolen-base attempts, the Bunt Table, and table-defined Hit & Run outcomes with explainable calculations, suggested state changes, and retained manual overrides. Batter and pitcher profiles can be saved locally, cleared with confirmation, and backed up or restored as a validated JSON file without creating a lineup or league. Saved games, trait generation, digital scorekeeping, and league simulation are not yet implemented.
 
 ## Run locally
 
@@ -67,7 +71,7 @@ The supplied Akers Games image remains unchanged in the project root. The rulebo
 - Do not add backend services or paid dependencies without an explicit decision.
 - Do not assume Scorecard Studio code or data is available for reuse.
 
-## Next decision
+## Development status
 
-Review the public release-candidate homepage and complete the local checks in [docs/RELEASE-CHECKLIST.md](docs/RELEASE-CHECKLIST.md). After acceptance, merge `develop` into `main`, enable GitHub Pages from the repository root, and verify the published homepage and Dice Companion before sharing the URL.
+The verified public release is published from `main`. Ongoing work is prepared and reviewed on `develop`, then promoted to `main` using the process in [docs/RELEASE-CHECKLIST.md](docs/RELEASE-CHECKLIST.md).
 

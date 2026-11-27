@@ -1,6 +1,6 @@
 # Rules citation and coverage audit
 
-Status: **Complete for the Modern Dice Companion release candidate**  
+Status: **Complete for the initial public Modern Dice Companion release**
 Audit date: **2026-11-06**
 
 This audit checks the rulebook page references shown with calculated results. It also records the result types that the Dice Companion deliberately leaves for a manual ruling. Detailed interpretations and user-approved rulings remain in `RULES-DECISIONS.md`.

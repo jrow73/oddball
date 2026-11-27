@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-11-10 — Initial public release
+
+### Released
+
+- Published the standalone Modern-rules Dice Companion through GitHub Pages
+- Verified the live homepage and Dice Companion at `https://jrow73.github.io/oddball/`
+
+### Changed
+
+- Updated repository status documentation to replace release-candidate language with the verified public-release status
+
 ## 2026-11-09 — Final local release audit
 
 ### Changed
